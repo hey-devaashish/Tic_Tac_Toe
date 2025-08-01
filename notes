@@ -1,0 +1,21 @@
+Index:
+    
+<div class="msg-container hide"> when we want to hide msg container than use it.
+
+css:
+
+vh= view port height.
+vmin= 1% of viewport's samller dimension.
+.game > diplay:flex; to place boxes in same line.
+      > flex wrap: wrap; if there is no space place it in new line.
+      > justify content: center; for  place in center.
+      > align item: center; for place in center.
+      > gap: 1.5vim; for space bw boxes.
+
+.box > border-radius: 1rem; for curvy border-radius.
+     > box-shadow: 0 0 1rem  rgba(0,0,0,0.5); for border shadow.
+
+
+JS:
+let boxes = variable (".box");= our class
+let resetbtn = variable.("#rstbtn"); = our id
